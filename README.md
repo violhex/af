@@ -18,3 +18,15 @@ The full set of primary fonts listed on Apple's font page.
 
 - [Apple Font Page](https://developer.apple.com/fonts/)
 - [7-zip](https://7-zip.org)
+
+## Changelog
+
+- 12/7/26
+    - Added subsets & python subset source
+        - Subsets are woff2 | web optimized | 572 MB -> 12.4 MB
+        - Python script relies on Google Harfbuzz python lib
+    - Added full set of Apple's primary fonts
+        - SF Pro
+        - SF Compact
+        - SF Mono
+        - New York

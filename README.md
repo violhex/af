@@ -17,4 +17,5 @@ Please know your rights surrounding these font's and their ToS.
 
 ## Sources
 
-[Apple Font Page](https://developer.apple.com/fonts/)
+- [Apple Font Page](https://developer.apple.com/fonts/)
+- [7-zip](https://7-zip.org)

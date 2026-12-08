@@ -1,19 +1,20 @@
 # AF - Apple Fonts
 
+---
+
 The full set of primary fonts listed on Apple's font page.
 
 ## Notice
 
-I am not attempting to "redistribute" these.
+1. **I am not attempting to "redistribute" these font sets.**
+2. **I am not advertising that you use these, nor am I asking for money.**
+3. **I ask that you do not take these font's and attempt to sell them, use them commercially, or in other words, wrongly use them.**
 
-I am not advertising that you use these, nor am I asking for money.
-I am simply hosting these for my own use, if you happen to use them, that is no fault of mine.
+***Please know your rights surrounding these font's and Apple's ToS.***
 
-I ask that you do not take these font's and attempt to sell them.
+>DISCLAIMER: Again, I am in no way shape or form responsible for how anyone uses these.
 
-Please know your rights surrounding these font's and their ToS.
-
-> DISCLAIMER: Again, I am in no way shape or form responsible for how anyone uses these.
+>DISCLAIMER: I am simply hosting these for my own use, if you happen to use them, that is no fault of mine.
 
 ## Sources
 

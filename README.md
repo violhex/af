@@ -1,7 +1,5 @@
 # AF - Apple Fonts
 
----
-
 The full set of primary fonts listed on Apple's font page.
 
 ## Notice
